@@ -1,0 +1,77 @@
+# Customer Sales Data Analysis Using Python
+
+## 1. Project Overview
+
+The Customer Sales Data Analysis project focuses on analyzing customer demographics, purchasing behaviour, sales performance, and customer feedback using Python.
+
+The main purpose of this project is to identify customer purchasing patterns, understand customer preferences, and generate meaningful business insights through data analysis and visualization.
+
+## 2. Dataset Description
+
+The project uses a Customer Sales Dataset containing customer details, registration information, purchase amounts, and feedback scores.
+
+- **Dataset Name:** Messy Customer Sales Dataset
+- **Total Records:** 10,200
+- **Total Columns:** 12
+- **File Format:** CSV
+- **Domain:** Sales and Customer Analytics
+
+### Dataset Features
+
+1. Customer_ID
+2. Name
+3. Gender
+4. Age
+5. City
+6. Signup_Date
+7. Last_Purchase_Date
+8. Purchase_Amount
+9. Feedback_Score
+10. Email
+11. Phone_Number
+12. Country
+
+## 3. Project Objectives
+
+- Analyze customer demographics based on age, gender, city, and country.
+- Understand customer purchasing behaviour.
+- Identify high-value customers based on purchase amounts.
+- Analyze sales performance across different cities.
+- Understand customer feedback and satisfaction.
+- Identify patterns and trends in customer data.
+- Generate useful business insights through visualization.
+
+## 4. Tools and Technologies Used
+
+- **Python:** Main programming language.
+- **Jupyter Notebook:** Development and analysis environment.
+- **Pandas:** Data cleaning and manipulation.
+- **NumPy:** Numerical operations.
+- **Matplotlib:** Data visualization.
+- **Seaborn:** Statistical visualization.
+
+## 5. Data Cleaning and Pre-processing
+
+The following data cleaning and preprocessing steps are performed:
+
+1. **Data Loading:** Imported the dataset using Pandas.
+2. **Initial Data Inspection:** Checked dataset shape, column names, data types, and statistical summaries.
+3. **Missing Value Handling:** Identified missing values and handled them using median and mode imputation where appropriate.
+4. **Duplicate Removal:** Identified and removed duplicate records.
+5. **Data Type Correction:** Converted date columns into datetime format and corrected numerical and categorical data types.
+6. **Inconsistent Value Handling:** Standardized inconsistent values in Gender, City, and Country columns.
+7. **Invalid Date Handling:** Identified invalid purchase dates and handled them appropriately.
+8. **Outlier Detection:** Used the Interquartile Range (IQR) method to identify unusual purchase amounts.
+9. **Feature Engineering:** Created new columns from existing data.
+10. **Data Filtering and Aggregation:** Filtered customer records and calculated sales summaries.
+
+### Derived Columns Created
+
+- **Age_Group:** Categorized customers into Young, Middle-aged, and Seniors.
+  - Young: 18–35 years
+  - Middle-aged: 36–55 years
+  - Seniors: 56 years and above
+- **Signup_Year:** Extracted the registration year.
+- **Signup_Month:** Extracted the registration month.
+- **Purchase_Duration:** Calculated the number of days between signup and last purchase.
+- **Purchase_Category:** Classified purchase amounts into Low, Medium, and High categories.
