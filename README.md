@@ -75,3 +75,68 @@ The following data cleaning and preprocessing steps are performed:
 - **Signup_Month:** Extracted the registration month.
 - **Purchase_Duration:** Calculated the number of days between signup and last purchase.
 - **Purchase_Category:** Classified purchase amounts into Low, Medium, and High categories.
+## Exploratory Data Analysis (EDA)
+
+Exploratory Data Analysis was performed to understand customer demographics, purchasing behaviour, feedback patterns, and customer signup trends.
+
+Python libraries such as Pandas, Matplotlib, and Seaborn were used to analyse the dataset and create different visualizations.
+
+### 1. Customer Gender Distribution
+- Analysed the distribution of customers based on gender.
+- Identified the percentage of male and female customers.
+- Used a pie chart to visualize the gender distribution.
+
+### 2. Customer Age Distribution
+- Examined the age distribution of customers.
+- Identified the most common customer age range.
+- Used a histogram to understand the distribution.
+
+### 3. Purchase Amount Distribution
+- Analysed customer purchase amounts.
+- Examined common spending ranges and the distribution of purchase values.
+- Used a KDE plot to visualize the spending pattern.
+
+### 4. Purchase Category Distribution
+- Divided purchase amounts into Low, Medium, and High categories.
+- Analysed the proportion of records in each category.
+- Used a donut chart for visualization.
+
+### 5. Purchase Amount by Age Group
+- Compared purchase amounts across different age groups.
+- Examined median spending and possible outliers.
+- Used a box plot for comparison.
+
+### 6. Feedback Score by Gender
+- Compared customer feedback scores across gender groups.
+- Examined differences in feedback distributions.
+- Used a violin plot for visualization.
+
+### 7. Age vs Purchase Amount
+- Analysed the relationship between customer age and purchase amount.
+- Examined whether age is associated with spending behaviour.
+- Used a scatter plot for visualization.
+
+### 8. Customer Density Analysis
+- Examined the concentration of customers across age and purchase amount ranges.
+- Used a hexbin plot to identify areas with higher record density.
+
+### 9. Monthly Customer Signup Trend
+- Analysed customer registrations over different months.
+- Identified changes in signup activity over time.
+- Used a line chart for visualization.
+
+### 10. Correlation Analysis
+- Examined relationships between numerical variables such as Age, Purchase Amount, and Feedback Score.
+- Used a correlation matrix and heatmap.
+
+### 11. Pairwise Relationship Analysis
+- Analysed relationships between multiple numerical variables.
+- Used a pair plot to identify patterns and possible relationships.
+
+### 12. Cumulative Purchase Amount Distribution
+- Examined the cumulative distribution of customer purchase amounts.
+- Used an ECDF plot to understand customer spending patterns.
+
+### EDA Summary
+
+EDA helped understand customer demographics, spending behaviour, feedback distribution, and signup patterns. The visualizations provided an overview of customer characteristics and relationships between important numerical variables.
